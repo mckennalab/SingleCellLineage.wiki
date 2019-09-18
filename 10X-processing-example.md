@@ -30,10 +30,9 @@ An example tearsheet is checked-into the repository in the following directory:
  -resMemReqParam mfree \
  -s /app/sc_GESTALT/scripts/ \
  -b /app/bin/ \
- **--noTree \**
- **--scala "/usr/bin/scala -nocompdaemon" \**
- **--umiLength 26 \**
- **--primersToUse NONE \**
- **--minimumUMIReads 2 \**
- **--umiIndex index2**
-
+ **--noTree \
+ --scala "/usr/bin/scala -nocompdaemon" \
+ --umiLength 26 \
+ --primersToUse NONE \
+ --minimumUMIReads 2 \
+ --umiIndex index2**
