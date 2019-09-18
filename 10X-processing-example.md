@@ -8,7 +8,7 @@ Running the pipeline with 10X data is much like processing traditional GESTALT d
 
 ## Step 1: setup your tearsheet
 
-You should have fastq files with the something like following layout: 
+You should have fastq files with the something like the following layout: 
 - R1 - 26 (or 28 for V3 chemistry) bases representing the cell barcode and UMI
 - R2 - The sequencing of your GESTALT barcode, 5' -> 3'. The length can vary depending on sequencing kits
 - I1 - 8 base sample index, you can ignore this if you only have one sample
@@ -30,9 +30,19 @@ An example tearsheet is checked-into the repository in the following directory:
  -resMemReqParam mfree \
  -s /app/sc_GESTALT/scripts/ \
  -b /app/bin/ \
- **--noTree \
  --scala "/usr/bin/scala -nocompdaemon" \
+ **--noTree \
  --umiLength 26 \
  --primersToUse NONE \
  --minimumUMIReads 2 \
  --umiIndex index2**
+
+The new additions are in bold at the bottom. 
+
+First **--noTree** ensures that we don't generate a tree at the end of the process. 
+
+umiLength is set to 26 bases, telling the pipeline to treat all of 10X barcode and UMI as a unique sequence associated with the molecule. 
+
+Here we set the minimum number of reads to 2, as we've heavily downsampled the data to make the example quick to run (even then most sequences don't surpass this threshold). 
+
+Lastly, we tell the pipeline to look to the second index as the source of our 10X barcodes
