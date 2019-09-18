@@ -41,8 +41,8 @@ The new additions are in bold at the bottom.
 
 First **--noTree** ensures that we don't generate a tree at the end of the process. 
 
-umiLength is set to 26 bases, telling the pipeline to treat all of 10X barcode and UMI as a unique sequence associated with the molecule. 
+**--umiLength** is set to 26 bases, telling the pipeline to treat all of 10X barcode and UMI as a unique sequence associated with the molecule. 
 
-Here we set the minimum number of reads to 2, as we've heavily downsampled the data to make the example quick to run (even then most sequences don't surpass this threshold). 
+Here we set the minimum number of reads to 2 (**--minimumUMIReads**), as we've heavily downsampled the data to make the example quick to run (even then most sequences don't surpass this threshold). 
 
-Lastly, we tell the pipeline to look to the second index as the source of our 10X barcodes
+Lastly, with **--umiIndex** we tell the pipeline to look to the second index as the source of our 10X barcodes
