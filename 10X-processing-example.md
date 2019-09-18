@@ -16,9 +16,5 @@ You should have fastq files with the something like following layout:
 The tearsheet then gets setup with your read 2 as the first fastq file (it contains what we want to map). We also move the read 1 to the second index slot as we'll just use that sequence to resolve unique molecules.
 
 An example tearsheet is checked-into the repository in the following directory:
-SingleCellLineage/tear_sheet_examples/10X_example
+[10X example directory](https://github.com/aaronmck/SingleCellLineage/tree/master/tear_sheet_examples/10X_example)
 
-
-
-
-umiIndex index2
